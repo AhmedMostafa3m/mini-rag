@@ -40,4 +40,4 @@ $ cp .env.example .env
 
 Set your environment variables in the `.env` file. Like `OPENAI_API_KEY` value.
 
-you can also set variables like `OPENROUTER_API_KEY`
+you can also set variables like `OPENROUTER_API_KEY` value.
